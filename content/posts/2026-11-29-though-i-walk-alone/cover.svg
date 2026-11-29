@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">虽千万人，吾独往矣；若有知己，愿共赴山海</title>
+<desc id="desc">日出时分，一位独行者站在山巅，远处是云海与层叠山峦。</desc>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#26384d"/><stop offset=".48" stop-color="#b77e70"/><stop offset=".78" stop-color="#f2c69a"/><stop offset="1" stop-color="#f6dfc0"/></linearGradient>
+  <linearGradient id="mist" x2="0" y2="1"><stop stop-color="#fff1df" stop-opacity=".88"/><stop offset="1" stop-color="#d7d9d5" stop-opacity=".15"/></linearGradient>
+  <linearGradient id="rock" x2="0" y2="1"><stop stop-color="#46515a"/><stop offset="1" stop-color="#172532"/></linearGradient>
+  <radialGradient id="sun"><stop stop-color="#fff8df"/><stop offset=".35" stop-color="#ffe2ad" stop-opacity=".9"/><stop offset="1" stop-color="#ffe2ad" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="1080" cy="340" r="230" fill="url(#sun)"/><circle cx="1080" cy="340" r="58" fill="#fff0ce"/>
+<path d="M0 470 L170 390 290 435 430 330 560 420 700 350 850 430 1010 325 1150 420 1320 340 1460 410 1600 350 1600 650 0 650Z" fill="#56616a" opacity=".52"/>
+<path d="M0 550 L180 470 300 520 470 405 610 520 790 430 930 520 1110 410 1280 500 1450 420 1600 490 1600 700 0 700Z" fill="#354653" opacity=".7"/>
+<path d="M0 570 Q170 500 330 565 T650 555 T980 555 T1300 535 T1600 560 L1600 760 0 760Z" fill="url(#mist)"/>
+<path d="M0 640 Q190 560 360 635 T720 620 T1060 630 T1390 600 T1600 635 L1600 900 0 900Z" fill="#e8e3dc" opacity=".62"/>
+<path d="M0 900 L0 785 150 720 260 750 390 650 510 700 620 625 760 710 900 650 1040 735 1170 675 1300 740 1430 680 1600 760 1600 900Z" fill="url(#rock)"/>
+<path d="M0 900 L180 790 310 820 430 720 570 770 700 700 840 800 980 750 1120 835 1280 760 1420 820 1600 770 1600 900Z" fill="#1d2b37"/>
+<path d="M470 735 Q540 690 610 710 L675 780 620 820 500 800Z" fill="#697078" opacity=".55"/>
+<!-- solitary traveler -->
+<circle cx="710" cy="604" r="18" fill="#18232d"/>
+<path d="M692 627 Q710 616 728 628 L741 704 730 744 708 744 697 699Z" fill="#1b2934"/>
+<path d="M694 640 L670 688 680 694 704 666 M728 640 L750 682 742 690 718 665" stroke="#1b2934" stroke-width="13" stroke-linecap="round" fill="none"/>
+<path d="M705 742 L695 790 M725 742 L735 790" stroke="#17232d" stroke-width="15" stroke-linecap="round"/>
+<path d="M747 665 L764 785" stroke="#d2b28b" stroke-width="5" stroke-linecap="round"/>
+<path d="M690 630 Q710 614 730 630 L736 674 686 674Z" fill="#4d5b64"/>
+<path d="M684 642 Q710 624 735 642 L742 690 680 690Z" fill="#354650"/>
+<text x="110" y="135" fill="#fff4e5" font-family="serif" font-size="43" letter-spacing="7">山河辽阔 · 人生漫长</text>
+<text x="110" y="220" fill="#fffaf1" font-family="serif" font-size="52" letter-spacing="3">虽千万人，吾独往矣；</text>
+<text x="110" y="292" fill="#fffaf1" font-family="serif" font-size="52" letter-spacing="3">若有知己，愿共赴山海。</text>
+<path d="M112 330 H430" stroke="#fff4e5" stroke-opacity=".65" stroke-width="2"/>
+<text x="112" y="375" fill="#fff4e5" font-family="sans-serif" font-size="22" letter-spacing="5">独自前行，也期待并肩</text>
+</svg>
