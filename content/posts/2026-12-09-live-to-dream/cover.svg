@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">好好活着，去幻想，去期盼</title>
+<desc id="desc">夕阳映照山海，一位旅人和一只猫坐在山崖边，眺望远方。</desc>
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#536477"/><stop offset=".44" stop-color="#d29a7b"/><stop offset=".78" stop-color="#f2c99d"/><stop offset="1" stop-color="#f8e7cb"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#fff5d8" stop-opacity=".98"/><stop offset=".25" stop-color="#ffe8bd" stop-opacity=".72"/><stop offset="1" stop-color="#ffe8bd" stop-opacity="0"/></radialGradient>
+  <linearGradient id="mountain" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#68747b"/><stop offset="1" stop-color="#354754"/></linearGradient>
+  <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#56616a"/><stop offset="1" stop-color="#1e2c36"/></linearGradient>
+  <linearGradient id="river" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0c9"/><stop offset=".5" stop-color="#e9b98f"/><stop offset="1" stop-color="#b87962"/></linearGradient>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="1120" cy="365" r="290" fill="url(#glow)"/><circle cx="1120" cy="365" r="62" fill="#fff0ce"/>
+<path d="M0 500 135 425 255 466 390 355 525 445 665 378 815 462 965 350 1090 432 1245 348 1385 422 1510 365 1600 405 1600 670 0 670Z" fill="#73808a" opacity=".58"/>
+<path d="M0 575 170 485 302 548 460 420 590 530 735 438 900 550 1065 420 1225 518 1375 430 1510 500 1600 470 1600 725 0 725Z" fill="url(#mountain)" opacity=".82"/>
+<path d="M0 615 Q180 550 345 618 T690 605 T1030 605 T1370 590 T1600 610 L1600 770 0 770Z" fill="#eee5d8" opacity=".54"/>
+<path d="M1280 535 C1165 565 1205 602 1080 620 C980 638 1040 675 925 700 C840 720 900 744 820 775" fill="none" stroke="url(#river)" stroke-width="30" stroke-linecap="round" opacity=".9"/>
+<path d="M0 900 0 785 125 735 250 775 380 672 500 730 625 650 760 732 895 672 1035 755 1160 690 1300 765 1450 690 1600 770 1600 900Z" fill="url(#rock)"/>
+<path d="M0 900 170 790 300 830 425 745 560 790 690 720 820 815 965 760 1110 850 1260 775 1410 840 1600 775 1600 900Z" fill="#1b2a35"/>
+<!-- tree branches -->
+<path d="M0 0 C75 65 72 125 150 176 M18 34 C105 16 140 28 205 63 M80 103 C145 92 180 103 235 145 M150 175 C195 165 230 182 275 219" fill="none" stroke="#25333a" stroke-width="16" stroke-linecap="round"/>
+<g fill="#33453f" opacity=".96">
+ <ellipse cx="58" cy="28" rx="62" ry="22" transform="rotate(18 58 28)"/><ellipse cx="140" cy="60" rx="57" ry="22" transform="rotate(-12 140 60)"/><ellipse cx="215" cy="130" rx="67" ry="25" transform="rotate(25 215 130)"/><ellipse cx="46" cy="138" rx="56" ry="23" transform="rotate(-20 46 138)"/><ellipse cx="260" cy="52" rx="52" ry="20" transform="rotate(-14 260 52)"/>
+</g>
+<!-- seated traveler -->
+<circle cx="500" cy="565" r="21" fill="#17232c"/>
+<path d="M475 594 Q500 574 526 596 L548 685 531 736 485 736 468 674Z" fill="#1d2c36"/>
+<path d="M478 610 Q444 643 438 691 L459 702 495 650 M523 610 Q556 648 565 684 L547 700 511 654" fill="none" stroke="#1d2c36" stroke-width="21" stroke-linecap="round"/>
+<path d="M485 730 474 790 M523 730 541 790" stroke="#17232c" stroke-width="20" stroke-linecap="round"/>
+<path d="M463 608 Q500 586 535 610 L548 690 459 690Z" fill="#394b56"/>
+<rect x="456" y="626" width="92" height="78" rx="16" fill="#31434e"/>
+<path d="M460 649 Q500 620 544 649" fill="none" stroke="#687780" stroke-width="7"/>
+<!-- cat companion -->
+<ellipse cx="640" cy="760" rx="58" ry="46" fill="#b8794f"/>
+<circle cx="638" cy="710" r="37" fill="#c88c5f"/>
+<path d="M609 685 613 650 637 674 659 650 670 688Z" fill="#c88c5f"/>
+<path d="M623 710 Q638 718 652 710" fill="none" stroke="#493d38" stroke-width="4" stroke-linecap="round"/>
+<path d="M678 770 Q722 744 705 710" fill="none" stroke="#b8794f" stroke-width="17" stroke-linecap="round"/>
+<!-- lantern and cup -->
+<rect x="285" y="760" width="34" height="50" rx="5" fill="#26333a" stroke="#d8b78b" stroke-width="4"/>
+<path d="M291 760 Q302 735 313 760" fill="none" stroke="#d8b78b" stroke-width="4"/>
+<circle cx="302" cy="783" r="11" fill="#ffd58e" opacity=".85"/>
+<path d="M346 794 h42 l-5 28 h-32Z" fill="#a4a9a7" stroke="#27363e" stroke-width="3"/>
+<text x="815" y="150" fill="#50372d" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="30" letter-spacing="8">契诃夫《幻想》 · 写给生活的一封信</text>
+<text x="815" y="275" fill="#493126" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="57" letter-spacing="3">我只想活着，去幻想，去期盼，</text>
+<text x="815" y="355" fill="#493126" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="57" letter-spacing="3">置身世间万事万物之中……</text>
+<path d="M820 395 H1450" stroke="#684b3c" stroke-width="2" opacity=".55"/>
+<text x="900" y="480" fill="#53382d" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="44">人生苦短，老朋友，</text>
+<text x="900" y="545" fill="#53382d" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="44">要好好珍惜一切。</text>
+<text x="900" y="610" fill="#694b3b" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="25" letter-spacing="5">愿我们在有限的生命里，活出无限的热爱</text>
+</svg>
