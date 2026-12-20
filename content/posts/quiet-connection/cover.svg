@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">真正舒服的关系，是不必刻意靠近</title>
+<desc id="desc">暮色山海之间，两个人安静相伴的意境插画。</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#d9dce0"/><stop offset=".52" stop-color="#f0c9a6"/><stop offset="1" stop-color="#f7dfc5"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#d6b99d"/><stop offset="1" stop-color="#8799a0"/></linearGradient>
+ <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#596d6b"/><stop offset="1" stop-color="#263b3b"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="1120" cy="310" r="95" fill="#fff0d5" opacity=".8" filter="url(#blur)"/>
+<circle cx="1120" cy="310" r="45" fill="#fff4df"/>
+<path d="M0 520 Q180 390 350 490 T700 475 T1050 470 T1600 450 V900 H0Z" fill="#9aa7a4" opacity=".62"/>
+<path d="M0 590 Q240 420 470 560 T900 520 T1300 510 T1600 530 V900 H0Z" fill="#758987" opacity=".78"/>
+<path d="M0 650 Q210 510 440 640 T850 610 T1260 590 T1600 620 V900 H0Z" fill="#506a68"/>
+<path d="M900 500 Q1120 470 1600 530 L1600 790 Q1320 735 1120 780 Q960 720 820 680Z" fill="url(#water)" opacity=".86"/>
+<path d="M0 710 Q300 640 560 730 T1040 720 L1180 900 H0Z" fill="url(#ground)"/>
+<path d="M0 760 Q260 680 500 760 T900 760 L1030 900 H0Z" fill="#263b3b"/>
+<g fill="#243635"><path d="M110 0 L40 260 H180Z"/><path d="M110 90 L0 340 H230Z"/><path d="M1500 0 L1400 270 H1590Z"/></g>
+<g fill="#1f3030"><path d="M570 710 q0 -120 75 -120 q70 0 70 120Z"/><circle cx="645" cy="585" r="42"/><path d="M520 710 q10 -90 55 -110 l40 70 40 -70 q55 20 65 110Z"/></g>
+<g fill="#b9a27f"><path d="M690 715 q0 -70 42 -70 q42 0 42 70Z"/><circle cx="732" cy="638" r="26"/><path d="M707 642 l-10 -27 25 12 18 -12 -4 27Z"/></g>
+<g fill="#f4e8d8" opacity=".85"><path d="M1020 560 q160 -25 290 12" fill="none" stroke="#f4e8d8" stroke-width="4"/><path d="M1110 650 q130 -18 250 10" fill="none" stroke="#f4e8d8" stroke-width="3"/></g>
+<rect x="90" y="90" width="660" height="230" rx="10" fill="#fffaf3" opacity=".24"/>
+<text x="130" y="175" fill="#344343" font-family="Georgia,serif" font-size="48" letter-spacing="5">QUIET CONNECTION</text>
+<text x="130" y="250" fill="#344343" font-family="serif" font-size="58">真正舒服的关系</text>
+<text x="130" y="315" fill="#344343" font-family="serif" font-size="34" opacity=".85">是不必刻意靠近</text>
+</svg>
