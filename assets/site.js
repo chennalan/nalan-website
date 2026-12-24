@@ -77,13 +77,12 @@
   })
   applyPreferences()
 
-  const progress = document.querySelector('[data-reading-progress]')
-  if (progress) {
+  const topProgress = document.querySelector('[data-reading-progress-top]')
+  if (topProgress) {
     const label = document.querySelector('[data-progress-label]')
     const article = document.querySelector('.article-column')
     const headings = [...document.querySelectorAll('.prose h2[id],.prose h3[id],.prose h4[id]')]
     const links = [...document.querySelectorAll('[data-toc-link]')]
-    const topProgress = document.querySelector('[data-reading-progress-top]')
     const ticks = [...document.querySelectorAll('[data-reading-tick]')]
 
     const metrics = () => {
@@ -115,7 +114,6 @@
       if (!article) return
       const { startY, endY, span } = metrics()
       const amount = endY > startY ? Math.min(100, Math.max(0, (scrollY - startY) / span * 100)) : 100
-      progress.style.width = `${amount}%`
       if (topProgress) topProgress.style.width = `${amount}%`
       if (label) label.textContent = `${Math.round(amount)}%`
 
