@@ -307,15 +307,15 @@ body.photo-lightbox-open{overflow:hidden}
 [data-theme="dark"] .article-rail-footer button:hover{color:var(--ink)}
 
 /* Reading progress with chapter ticks */
-.reading-ticks{position:fixed;z-index:25;top:0;left:0;right:0;height:20px;pointer-events:none}
-.reading-ticks-track{position:absolute;top:0;left:0;right:0;height:2px;background:color-mix(in srgb,var(--line) 72%,transparent)}
+.reading-ticks{position:fixed;z-index:25;top:0;left:12px;right:12px;height:22px;pointer-events:none}
+.reading-ticks-track{position:absolute;top:5px;left:0;right:0;height:3px;border-radius:2px;background:color-mix(in srgb,var(--line) 72%,transparent)}
 .reading-ticks-track i{display:block;width:0;height:100%;background:var(--accent);box-shadow:0 0 8px color-mix(in srgb,var(--accent) 35%,transparent)}
-.reading-tick{position:absolute;top:0;width:22px;height:20px;margin-left:-11px;pointer-events:auto;display:flex;align-items:flex-start;justify-content:center}
-.reading-tick-dot{display:block;width:7px;height:7px;margin-top:-2.5px;border-radius:50%;background:var(--paper);border:1.5px solid var(--faint);transition:background .18s,border-color .18s,transform .18s}
+.reading-tick{position:absolute;top:0;width:24px;height:22px;margin-left:-12px;padding:2px 0 0;border:0;background:none;cursor:pointer;pointer-events:auto;display:flex;align-items:flex-start;justify-content:center}
+.reading-tick-dot{display:block;width:9px;height:9px;border-radius:50%;background:var(--paper);border:2px solid var(--muted);transition:background .18s,border-color .18s,transform .18s}
 .reading-tick:hover .reading-tick-dot,.reading-tick:focus-visible .reading-tick-dot{border-color:var(--accent);transform:scale(1.25)}
 .reading-tick.is-done .reading-tick-dot{background:var(--accent);border-color:var(--accent)}
 .reading-tick.is-current .reading-tick-dot{background:var(--accent);border-color:var(--accent);transform:scale(1.45);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 18%,transparent)}
-.reading-tick-tip{position:absolute;top:16px;left:50%;transform:translate(-50%,3px);max-width:min(240px,70vw);padding:4px 9px;border:1px solid var(--line);border-radius:5px;background:var(--paper);box-shadow:0 8px 24px #28251b14;color:var(--ink);font-size:11px;line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;pointer-events:none;transition:opacity .15s,transform .15s}
+.reading-tick-tip{position:absolute;top:20px;left:50%;transform:translate(-50%,3px);max-width:min(240px,70vw);padding:4px 9px;border:1px solid var(--line);border-radius:5px;background:var(--paper);box-shadow:0 8px 24px #28251b14;color:var(--ink);font-size:11px;line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;pointer-events:none;transition:opacity .15s,transform .15s}
 .reading-tick.is-first .reading-tick-tip{left:0;transform:translate(0,3px)}
 .reading-tick.is-last .reading-tick-tip{left:auto;right:0;transform:translate(0,3px)}
 .reading-tick:hover .reading-tick-tip,.reading-tick:focus-visible .reading-tick-tip{opacity:1;transform:translate(-50%,0)}

@@ -99,6 +99,10 @@
       if (!article || !ticks.length) return
       const { startY, span } = metrics()
       ticks.forEach((tick, i) => {
+        if (tick.dataset.progressTick !== undefined) {
+          tick.style.left = `${tick.dataset.progressTick}%`
+          return
+        }
         const heading = headings[i]
         if (!heading) return
         const headingY = heading.getBoundingClientRect().top + scrollY - 150
@@ -121,10 +125,17 @@
       })
       links.forEach((link, i) => link.classList.toggle('active', i === current))
       const finished = amount >= 99.5
+      // Segment ticks (articles without chapters) light up by progress;
+      // chapter ticks keep following the current heading.
+      const segmentAt = ticks.map((tick) => tick.dataset.progressTick === undefined ? null : Number(tick.dataset.progressTick))
+      const currentSegment = segmentAt.reduce((acc, at, i) => at !== null && amount >= at - 0.5 ? i : acc, -1)
       ticks.forEach((tick, i) => {
-        tick.classList.toggle('is-done', finished || i < current - 1)
-        tick.classList.toggle('is-current', !finished && i === current - 1)
-        if (!finished && i === current - 1) tick.setAttribute('aria-current', 'true')
+        const isSegment = segmentAt[i] !== null
+        const done = isSegment ? finished || i < currentSegment : finished || i < current - 1
+        const isCurrent = isSegment ? !finished && i === currentSegment : !finished && i === current - 1
+        tick.classList.toggle('is-done', done)
+        tick.classList.toggle('is-current', isCurrent)
+        if (isCurrent) tick.setAttribute('aria-current', 'true')
         else tick.removeAttribute('aria-current')
       })
     }
@@ -141,6 +152,13 @@
     addEventListener('load', () => { layoutTicks(); update() })
     layoutTicks()
     update()
+    ticks.forEach((tick) => {
+      if (tick.dataset.progressTick === undefined) return
+      tick.addEventListener('click', () => {
+        const { startY, span } = metrics()
+        scrollTo({ top: startY + span * Number(tick.dataset.progressTick) / 100, behavior: preferences.smooth ? 'smooth' : 'auto' })
+      })
+    })
     document.querySelectorAll('[data-top]').forEach((button) => button.addEventListener('click', () => scrollTo({ top: 0, behavior: preferences.smooth ? 'smooth' : 'auto' })))
     document.querySelectorAll('[data-toc-link]').forEach((link) => link.addEventListener('click', () => {
       document.querySelectorAll('[data-toc-link]').forEach((item) => item.classList.remove('active'))
