@@ -83,13 +83,36 @@
     const article = document.querySelector('.article-column')
     const headings = [...document.querySelectorAll('.prose h2[id],.prose h3[id],.prose h4[id]')]
     const links = [...document.querySelectorAll('[data-toc-link]')]
+    const topProgress = document.querySelector('[data-reading-progress-top]')
+    const ticks = [...document.querySelectorAll('[data-reading-tick]')]
+
+    const metrics = () => {
+      const startY = article.getBoundingClientRect().top + scrollY
+      const endY = startY + article.offsetHeight - innerHeight
+      return { startY, endY, span: Math.max(1, endY - startY) }
+    }
+
+    // Place each chapter tick where that chapter actually sits in the article,
+    // measured against the same scroll range the progress line uses. A tick
+    // lights up exactly when the line reaches it.
+    const layoutTicks = () => {
+      if (!article || !ticks.length) return
+      const { startY, span } = metrics()
+      ticks.forEach((tick, i) => {
+        const heading = headings[i]
+        if (!heading) return
+        const headingY = heading.getBoundingClientRect().top + scrollY - 150
+        const at = Math.min(100, Math.max(0, (headingY - startY) / span * 100))
+        tick.style.left = `${at}%`
+      })
+    }
 
     const update = () => {
       if (!article) return
-      const startY = article.getBoundingClientRect().top + scrollY
-      const endY = startY + article.offsetHeight - innerHeight
-      const amount = endY > startY ? Math.min(100, Math.max(0, (scrollY - startY) / (endY - startY) * 100)) : 100
+      const { startY, endY, span } = metrics()
+      const amount = endY > startY ? Math.min(100, Math.max(0, (scrollY - startY) / span * 100)) : 100
       progress.style.width = `${amount}%`
+      if (topProgress) topProgress.style.width = `${amount}%`
       if (label) label.textContent = `${Math.round(amount)}%`
 
       let current = 0
@@ -97,10 +120,26 @@
         if (heading.getBoundingClientRect().top <= 150) current = i + 1
       })
       links.forEach((link, i) => link.classList.toggle('active', i === current))
+      const finished = amount >= 99.5
+      ticks.forEach((tick, i) => {
+        tick.classList.toggle('is-done', finished || i < current - 1)
+        tick.classList.toggle('is-current', !finished && i === current - 1)
+        if (!finished && i === current - 1) tick.setAttribute('aria-current', 'true')
+        else tick.removeAttribute('aria-current')
+      })
     }
 
-    addEventListener('scroll', update, { passive: true })
-    addEventListener('resize', update)
+    let ticking = false
+    const requestUpdate = () => {
+      if (ticking) return
+      ticking = true
+      requestAnimationFrame(() => { ticking = false; update() })
+    }
+
+    addEventListener('scroll', requestUpdate, { passive: true })
+    addEventListener('resize', () => { layoutTicks(); requestUpdate() })
+    addEventListener('load', () => { layoutTicks(); update() })
+    layoutTicks()
     update()
     document.querySelectorAll('[data-top]').forEach((button) => button.addEventListener('click', () => scrollTo({ top: 0, behavior: preferences.smooth ? 'smooth' : 'auto' })))
     document.querySelectorAll('[data-toc-link]').forEach((link) => link.addEventListener('click', () => {
